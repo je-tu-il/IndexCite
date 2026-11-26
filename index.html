@@ -8,7 +8,7 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       background: #16161a;
-      color: #e6e6ea;
+      color: #212723;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       min-height: 100vh;
       display: flex;
@@ -31,7 +31,7 @@
     .badge-icon {
       width: 36px;
       height: 36px;
-      background: linear-gradient(135deg, #7c3aed, #4f46e5);
+      background: linear-gradient(135deg, #315e79, #25495d);
       border-radius: 8px;
       display: flex;
       align-items: center;
@@ -40,11 +40,11 @@
       color: white;
     }
     h1 { font-size: 1.15rem; font-weight: 600; }
-    p.sub { font-size: 0.85rem; color: #9494a3; margin-top: 2px; }
+    p.sub { font-size: 0.85rem; color: #514e45; margin-top: 2px; }
     .badge-pill {
-      background: #2e1065;
-      color: #c4b5fd;
-      border: 1px solid #5b21b6;
+      background: #e2e7d2;
+      color: #315e79;
+      border: 1px solid #828b7a;
       font-size: 0.75rem;
       padding: 2px 8px;
       border-radius: 12px;
@@ -56,25 +56,25 @@
       gap: 12px;
     }
     .stat-badge {
-      background: #1f1f24;
-      border: 1px solid #2e2e38;
+      background: #fffaf0;
+      border: 1px solid #a49d8e;
       border-radius: 8px;
       padding: 6px 12px;
       font-size: 0.85rem;
-      color: #9494a3;
+      color: #514e45;
     }
-    .stat-badge strong { color: #34d399; }
+    .stat-badge strong { color: #386441; }
     .btn-clear {
-      background: #1f1f24;
-      border: 1px solid #2e2e38;
-      color: #e6e6ea;
+      background: #fffaf0;
+      border: 1px solid #a49d8e;
+      color: #212723;
       padding: 6px 14px;
       border-radius: 8px;
       cursor: pointer;
       font-size: 0.85rem;
       transition: all 0.15s;
     }
-    .btn-clear:hover { background: #2e2e38; }
+    .btn-clear:hover { background: #a49d8e; }
 
     .main-grid {
       display: grid;
@@ -87,8 +87,8 @@
       .main-grid { grid-template-columns: 1fr; }
     }
     .panel {
-      background: #1f1f24;
-      border: 1px solid #2e2e38;
+      background: #fffaf0;
+      border: 1px solid #a49d8e;
       border-radius: 12px;
       display: flex;
       flex-direction: column;
@@ -96,21 +96,21 @@
       box-shadow: 0 8px 24px rgba(0,0,0,0.3);
     }
     .panel-header {
-      background: #19191d;
+      background: #e6e1d2;
       padding: 10px 14px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      border-bottom: 1px solid #2e2e38;
+      border-bottom: 1px solid #a49d8e;
       font-size: 0.8rem;
       font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.05em;
     }
-    .panel-header.left { color: #a1a1aa; }
-    .panel-header.right { color: #34d399; }
+    .panel-header.left { color: #514e45; }
+    .panel-header.right { color: #386441; }
     .btn-copy {
-      background: #7c3aed;
+      background: #315e79;
       color: white;
       border: none;
       padding: 6px 14px;
@@ -123,14 +123,14 @@
       gap: 6px;
       transition: background 0.15s;
     }
-    .btn-copy:hover { background: #6d28d9; }
+    .btn-copy:hover { background: #25495d; }
     .btn-copy.copied { background: #059669; }
 
     textarea {
       flex: 1;
       width: 100%;
       background: #121215;
-      color: #e6e6ea;
+      color: #212723;
       border: none;
       padding: 14px;
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -140,13 +140,13 @@
       outline: none;
     }
     textarea::placeholder { color: #52525b; }
-    #output { color: #d4d4d8; background: #141418; }
+    #output { color: #212723; background: #fffaf0; }
   
 header h1 { font-size: clamp(1.35rem, 4vw, 2.2rem); letter-spacing: -.035em; }
 .toolbar, .panel-header { gap: .5rem; flex-wrap: wrap; }
 .panel { min-width: 0; }
 .btn-clear, .btn-copy { min-height: 44px; }
-:where(a, button, input, textarea):focus-visible { outline: 2px solid #c4aeff; outline-offset: 3px; }
+:where(a, button, input, textarea):focus-visible { outline: 2px solid #315e79; outline-offset: 3px; }
 @media (max-width: 720px) {
   .main-grid { grid-template-columns: minmax(0, 1fr); }
 }
